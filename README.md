@@ -33,4 +33,4 @@ Atualmente, estou aprofundando meus conhecimentos em Python para dados, SQL e in
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ester%20teixeira-D94F80?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ester-teixeira-44b5201b2)
 
-<sub>brasileira nata, curiosa por natureza. 🇧🇷</sub>
+

@@ -15,6 +15,7 @@ Estudo Engenharia da Computação na UFOP, tenho formação técnica em Desenvol
 ![GTM](https://img.shields.io/badge/GTM-262626?style=flat-square&logo=googletagmanager&logoColor=4285F4)
 ![Git](https://img.shields.io/badge/Git-262626?style=flat-square&logo=git&logoColor=F05032)
 ![Java](https://img.shields.io/badge/Java-262626?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-262626?style=flat-square&logo=c&logoColor=A8B9CC)
 
 ## algumas coisas que construo por aqui
 

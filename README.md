@@ -1,4 +1,4 @@
-# oi, eu sou a Ester. 💋
+# oi, eu sou a Ester.
 
 *just a girl who analyzes data.*
 

@@ -4,7 +4,7 @@
 
 Estudo Engenharia da Computação na UFOP, tenho formação técnica em Desenvolvimento de Sistemas e trabalho com análise de dados. Gosto de investigar números que não batem, construir dashboards e automatizar tarefas que ninguém deveria precisar repetir todo dia.
 
-De vez em quando, também publico alguns sistemas em Java que desenvolvi no curso técnico. Adoro entrar nesse personagem dev também.
+De vez em quando, também publico alguns sistemas em Java que desenvolvo no curso técnico.
 
 ## meu universo
 
